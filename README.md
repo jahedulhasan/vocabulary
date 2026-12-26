@@ -61,15 +61,6 @@ Progress is stored locally in the browser using the dedicated key:
 vocab_app_combined_3099_progressive_v1
 ```
 
-This key is separate from the other vocabulary practice websites. Progress is specific to the browser and website origin; it does not automatically sync between devices. Use **Export progress** to keep a backup and **Import progress** to restore it.
+Progress is specific to the browser you practice on; it does not automatically sync between devices. Use **Export progress** to keep a backup and **Import progress** to restore it.
 
 **Reset all** erases the saved mastery progress and flashcard deck and returns the application to Stage 1.
-
-## Files
-
-| File | Description |
-| --- | --- |
-| `index.html` | Complete progressive vocabulary practice application |
-| `combined_vocabulary_3099.json` | Combined database containing each word, sequential ID, part of speech and meaning |
-| `README.md` | Project documentation |
-
