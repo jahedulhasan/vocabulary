@@ -47,7 +47,7 @@ The original practice interface is preserved. Only currently unlocked words appe
 
 ## Getting started
 
-1. Open `combined_vocabulary_3099_progressive.html` in a web browser.
+1. Open `index.html` in a web browser.
 2. Select **Start Drill** to begin practicing the original 1,000 words.
 3. Master every available word to unlock the next batch.
 
@@ -69,7 +69,7 @@ This key is separate from the other vocabulary practice websites. Progress is sp
 
 | File | Description |
 | --- | --- |
-| `combined_vocabulary_3099_progressive.html` | Complete progressive vocabulary practice application |
+| `index.html` | Complete progressive vocabulary practice application |
 | `combined_vocabulary_3099.json` | Combined database containing each word, sequential ID, part of speech and meaning |
 | `README.md` | Project documentation |
 
